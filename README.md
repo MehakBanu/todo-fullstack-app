@@ -1,7 +1,3 @@
-
-# 🚀 README.md (Professional Version)
-
-
 # 📝 Todo Full-Stack Application
 
 A full-stack Todo application built using:
